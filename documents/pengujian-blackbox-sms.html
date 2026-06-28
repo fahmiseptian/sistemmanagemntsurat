@@ -1,0 +1,222 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<meta name="ProgId" content="Word.Document">
+<meta name="Generator" content="Microsoft Word">
+<title>Dokumen Pengujian Black Box - SMS SDN Periuk 1</title>
+<!--[if gte mso 9]>
+<xml>
+<w:WordDocument>
+<w:View>Print</w:View>
+<w:Zoom>100</w:Zoom>
+<w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+@page { size: A4 landscape; margin: 1.5cm; }
+body { font-family: "Times New Roman", Times, serif; font-size: 11pt; color: #000; margin: 0; padding: 0; }
+h2 { font-size: 13pt; margin: 16pt 0 8pt 0; }
+p { margin: 0 0 6pt 0; }
+.doc-header { border: 1.5pt solid #000; padding: 10pt; margin-bottom: 14pt; text-align: center; }
+.doc-header .title { font-size: 13pt; font-weight: bold; text-transform: uppercase; margin: 6pt 0; }
+.center { text-align: center; }
+.note { font-size: 9pt; font-style: italic; margin-top: 12pt; }
+.page-break { page-break-before: always; }
+
+table { border-collapse: collapse; width: 100%; table-layout: fixed; margin-bottom: 14pt; }
+table.info td, table.info th { border: 1pt solid #000; padding: 5pt 6pt; font-size: 11pt; vertical-align: top; }
+table.info th { background: #FFF2CC; text-align: center; font-weight: bold; }
+table.info td.label { width: 28%; font-weight: bold; background: #F9F9F9; }
+
+table.tc { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 10pt; }
+table.tc th, table.tc td { border: 1pt solid #000; padding: 5pt 4pt; vertical-align: top; word-wrap: break-word; }
+table.tc th { background: #FFF2CC; text-align: center; font-weight: bold; vertical-align: middle; font-size: 10pt; }
+table.tc td.c { text-align: center; vertical-align: middle; }
+table.tc col.c-no { width: 4%; }
+table.tc col.c-mod { width: 9%; }
+table.tc col.c-id { width: 9%; }
+table.tc col.c-skn { width: 16%; }
+table.tc col.c-lang { width: 20%; }
+table.tc col.c-hrp { width: 18%; }
+table.tc col.c-dmt { width: 14%; }
+table.tc col.c-kes { width: 10%; }
+
+table.sign td { border: none; width: 50%; text-align: center; padding-top: 20pt; font-size: 11pt; }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+<p><strong>PEMERINTAH KOTA TANGERANG</strong></p>
+<p><strong>DINAS PENDIDIKAN — UPT SDN NEGERI PERIUK 1</strong></p>
+<p class="title">Dokumen Pengujian Black Box</p>
+<p><strong>Sistem Manajemen Surat (SMS)</strong></p>
+<p>SDN Periuk 1 — Kota Tangerang</p>
+</div>
+
+<h2>1. Informasi Dokumen</h2>
+<table class="info">
+<tr><td class="label">Judul Dokumen</td><td>Pengujian Black Box Sistem Manajemen Surat</td></tr>
+<tr><td class="label">Nama Sistem</td><td>SMS (Sistem Manajemen Surat)</td></tr>
+<tr><td class="label">Versi Aplikasi</td><td>1.0</td></tr>
+<tr><td class="label">Jenis Pengujian</td><td>Black Box Testing</td></tr>
+<tr><td class="label">URL Aplikasi</td><td>http://localhost:8000</td></tr>
+<tr><td class="label">Tanggal Pengujian</td><td>________________________</td></tr>
+<tr><td class="label">Nama Penguji</td><td>________________________</td></tr>
+</table>
+
+<h2>2. Akun Uji</h2>
+<table class="info">
+<tr><th>No</th><th>Peran</th><th>Email</th><th>Password</th></tr>
+<tr><td class="center">1</td><td>Admin / TU</td><td>admin@sms.test</td><td>password</td></tr>
+<tr><td class="center">2</td><td>Kepala Sekolah</td><td>kepsek@sms.test</td><td>password</td></tr>
+<tr><td class="center">3</td><td>Guru</td><td>guru@sms.test</td><td>password</td></tr>
+<tr><td class="center">4</td><td>Orang Tua</td><td>ortu@sms.test</td><td>password</td></tr>
+</table>
+
+<h2>3. Kriteria Kesimpulan</h2>
+<table class="info">
+<tr><th>Kesimpulan</th><th>Keterangan</th></tr>
+<tr><td class="center">Sesuai</td><td>Hasil yang diamati sama dengan hasil yang diharapkan</td></tr>
+<tr><td class="center">Tidak Sesuai</td><td>Hasil yang diamati berbeda dari hasil yang diharapkan</td></tr>
+</table>
+
+<h2>4. Daftar Test Case</h2>
+<p><em>Isi kolom "Hasil yang Diamati" saat pengujian, lalu tulis "Sesuai" atau "Tidak Sesuai" pada kolom Kesimpulan.</em></p>
+
+<table class="tc">
+<colgroup>
+<col class="c-no"><col class="c-mod"><col class="c-id"><col class="c-skn">
+<col class="c-lang"><col class="c-hrp"><col class="c-dmt"><col class="c-kes">
+</colgroup>
+<tr>
+<th>No</th>
+<th>Modul</th>
+<th>ID TC</th>
+<th>Skenario Pengujian</th>
+<th>Langkah-Langkah Uji</th>
+<th>Hasil yang Diharapkan</th>
+<th>Hasil yang Diamati</th>
+<th>Kesimpulan</th>
+</tr>
+
+<!-- AUTENTIKASI -->
+<tr><td class="c">1</td><td>Login</td><td>TC-AUTH-01</td><td>Login berhasil dengan kredensial valid (admin@sms.test / password)</td><td>1. Buka halaman login<br>2. Isi email dan password<br>3. Klik Masuk</td><td>Berhasil masuk ke dashboard Admin</td><td></td><td class="c"></td></tr>
+<tr><td class="c">2</td><td>Login</td><td>TC-AUTH-02</td><td>Login gagal dengan password salah</td><td>1. Buka halaman login<br>2. Isi password salah<br>3. Klik Masuk</td><td>Tetap di login, muncul pesan error</td><td></td><td class="c"></td></tr>
+<tr><td class="c">3</td><td>Login</td><td>TC-AUTH-03</td><td>Login gagal email tidak terdaftar</td><td>1. Isi email tidak terdaftar<br>2. Klik Masuk</td><td>Tetap di login, muncul pesan error</td><td></td><td class="c"></td></tr>
+<tr><td class="c">4</td><td>Login</td><td>TC-AUTH-04</td><td>Registrasi publik tidak tersedia</td><td>1. Akses URL /register</td><td>Halaman tidak ditemukan (404)</td><td></td><td class="c"></td></tr>
+<tr><td class="c">5</td><td>Logout</td><td>TC-AUTH-05</td><td>Logout berhasil</td><td>1. Login admin<br>2. Klik Keluar</td><td>Kembali ke halaman login</td><td></td><td class="c"></td></tr>
+
+<!-- DASHBOARD -->
+<tr><td class="c">6</td><td>Dashboard</td><td>TC-DSH-01</td><td>Dashboard Admin menampilkan statistik</td><td>1. Login admin<br>2. Buka Dashboard</td><td>Tampil kartu statistik dan menu cepat</td><td></td><td class="c"></td></tr>
+<tr><td class="c">7</td><td>Dashboard</td><td>TC-DSH-02</td><td>Dashboard Kepala Sekolah menampilkan ringkasan</td><td>1. Login kepsek<br>2. Buka Dashboard</td><td>Tampil statistik surat per periode</td><td></td><td class="c"></td></tr>
+<tr><td class="c">8</td><td>Dashboard</td><td>TC-DSH-03</td><td>Dashboard Guru menampilkan permintaan</td><td>1. Login guru<br>2. Buka Dashboard</td><td>Tampil statistik permintaan surat</td><td></td><td class="c"></td></tr>
+
+<!-- KELOLA PENGGUNA -->
+<tr><td class="c">9</td><td>Kelola Pengguna</td><td>TC-USR-01</td><td>Admin menambah akun Guru</td><td>1. Menu Kelola Pengguna<br>2. Tambah Pengguna<br>3. Isi form &amp; simpan</td><td>Akun guru baru muncul di daftar</td><td></td><td class="c"></td></tr>
+<tr><td class="c">10</td><td>Kelola Pengguna</td><td>TC-USR-02</td><td>Admin menambah akun Orang Tua</td><td>1. Tambah Pengguna<br>2. Pilih peran Orang Tua<br>3. Simpan</td><td>Akun orang tua berhasil dibuat</td><td></td><td class="c"></td></tr>
+<tr><td class="c">11</td><td>Kelola Pengguna</td><td>TC-USR-03</td><td>Hanya 1 akun Kepala Sekolah</td><td>1. Tambah Pengguna<br>2. Coba pilih Kepala Sekolah</td><td>Opsi dinonaktifkan / muncul peringatan</td><td></td><td class="c"></td></tr>
+<tr><td class="c">12</td><td>Kelola Pengguna</td><td>TC-USR-04</td><td>Admin mengedit data pengguna</td><td>1. Klik Edit<br>2. Ubah nama<br>3. Simpan</td><td>Data pengguna terupdate</td><td></td><td class="c"></td></tr>
+<tr><td class="c">13</td><td>Kelola Pengguna</td><td>TC-USR-05</td><td>Admin tidak bisa hapus akun sendiri</td><td>1. Cari akun yang sedang login</td><td>Tombol Hapus tidak tersedia</td><td></td><td class="c"></td></tr>
+<tr><td class="c">14</td><td>Kelola Pengguna</td><td>TC-USR-06</td><td>Filter pengguna per peran</td><td>1. Klik filter Orang Tua</td><td>Hanya tampil pengguna Orang Tua</td><td></td><td class="c"></td></tr>
+
+<!-- KATEGORI -->
+<tr><td class="c">15</td><td>Kategori Surat</td><td>TC-KAT-01</td><td>Menambah kategori surat</td><td>1. Menu Kategori Surat<br>2. Tambah Kategori<br>3. Simpan</td><td>Kategori baru muncul di daftar</td><td></td><td class="c"></td></tr>
+<tr><td class="c">16</td><td>Kategori Surat</td><td>TC-KAT-02</td><td>Mengedit kategori surat</td><td>1. Klik Edit<br>2. Ubah nama<br>3. Simpan</td><td>Nama kategori terupdate</td><td></td><td class="c"></td></tr>
+<tr><td class="c">17</td><td>Kategori Surat</td><td>TC-KAT-03</td><td>Menghapus kategori surat</td><td>1. Klik Hapus<br>2. Konfirmasi</td><td>Kategori terhapus dari daftar</td><td></td><td class="c"></td></tr>
+
+<!-- KELOLA SURAT -->
+<tr><td class="c">18</td><td>Kelola Surat</td><td>TC-SRT-01</td><td>Admin membuat surat baru</td><td>1. Buat Surat<br>2. Isi langkah 1 &amp; 2<br>3. Simpan</td><td>Surat tersimpan, status Menunggu Persetujuan</td><td></td><td class="c"></td></tr>
+<tr><td class="c">19</td><td>Kelola Surat</td><td>TC-SRT-02</td><td>Admin memproses permintaan surat</td><td>1. Klik Proses Permintaan</td><td>Surat dibuat, diarahkan ke halaman edit</td><td></td><td class="c"></td></tr>
+<tr><td class="c">20</td><td>Kelola Surat</td><td>TC-SRT-03</td><td>Admin mengedit surat belum disetujui</td><td>1. Klik Edit<br>2. Ubah isi<br>3. Simpan</td><td>Perubahan surat tersimpan</td><td></td><td class="c"></td></tr>
+<tr><td class="c">21</td><td>Kelola Surat</td><td>TC-SRT-04</td><td>Surat disetujui tidak bisa diedit</td><td>1. Buka surat approved<br>2. Periksa tombol Edit</td><td>Tombol Edit tidak ditampilkan</td><td></td><td class="c"></td></tr>
+
+<!-- PERMINTAAN -->
+<tr><td class="c">22</td><td>Permintaan Surat</td><td>TC-REQ-01</td><td>Guru mengajukan permintaan surat</td><td>1. Ajukan Permintaan<br>2. Isi form<br>3. Kirim</td><td>Permintaan tersimpan, status Menunggu</td><td></td><td class="c"></td></tr>
+<tr><td class="c">23</td><td>Permintaan Surat</td><td>TC-REQ-02</td><td>Validasi alasan terlalu pendek</td><td>1. Isi alasan &lt; 10 karakter<br>2. Kirim</td><td>Muncul pesan validasi error</td><td></td><td class="c"></td></tr>
+<tr><td class="c">24</td><td>Permintaan Surat</td><td>TC-REQ-03</td><td>Orang tua lihat riwayat permintaan</td><td>1. Login ortu<br>2. Buka Permintaan Surat</td><td>Daftar permintaan sendiri ditampilkan</td><td></td><td class="c"></td></tr>
+<tr><td class="c">25</td><td>Permintaan Surat</td><td>TC-REQ-04</td><td>Guru tidak bisa akses halaman admin</td><td>1. Akses /users</td><td>Akses ditolak (403)</td><td></td><td class="c"></td></tr>
+
+<!-- PERSETUJUAN -->
+<tr><td class="c">26</td><td>Tanda Tangan</td><td>TC-TTD-01</td><td>Kepsek upload tanda tangan digital</td><td>1. Menu Persetujuan tanda tangan<br>2. Upload file<br>3. Simpan</td><td>Pratinjau TTD tampil, status aktif</td><td></td><td class="c"></td></tr>
+<tr><td class="c">27</td><td>Tanda Tangan</td><td>TC-TTD-02</td><td>Kepsek mengganti tanda tangan</td><td>1. Upload file TTD baru<br>2. Simpan</td><td>Pratinjau berubah ke gambar baru</td><td></td><td class="c"></td></tr>
+<tr><td class="c">28</td><td>Persetujuan</td><td>TC-APR-01</td><td>Kepsek menyetujui surat</td><td>1. Buka surat pending<br>2. Klik Setujui Surat</td><td>Status Disetujui, TTD di posisi benar</td><td></td><td class="c"></td></tr>
+<tr><td class="c">29</td><td>Persetujuan</td><td>TC-APR-02</td><td>Kepsek tidak bisa setujui tanpa TTD</td><td>1. Tanpa upload TTD<br>2. Coba setujui surat</td><td>Tombol Setujui dinonaktifkan</td><td></td><td class="c"></td></tr>
+<tr><td class="c">30</td><td>Persetujuan</td><td>TC-APR-03</td><td>Kepsek menolak surat</td><td>1. Klik Tolak<br>2. Isi alasan<br>3. Konfirmasi</td><td>Status surat menjadi Ditolak</td><td></td><td class="c"></td></tr>
+<tr><td class="c">31</td><td>Surat Masuk</td><td>TC-VIW-01</td><td>Kepsek lihat surat masuk (read-only)</td><td>1. Menu Surat Masuk<br>2. Klik Lihat</td><td>Detail tampil tanpa edit/hapus</td><td></td><td class="c"></td></tr>
+<tr><td class="c">32</td><td>Surat Keluar</td><td>TC-VIW-02</td><td>Kepsek lihat surat keluar (read-only)</td><td>1. Menu Surat Keluar<br>2. Klik Lihat</td><td>Detail tampil, bisa unduh PDF</td><td></td><td class="c"></td></tr>
+
+<!-- PDF & CAP BASAH -->
+<tr><td class="c">33</td><td>Unduh PDF</td><td>TC-PDF-01</td><td>Admin unduh surat disetujui (PDF)</td><td>1. Buka surat approved<br>2. Klik Unduh PDF</td><td>File PDF terunduh dengan TTD benar</td><td></td><td class="c"></td></tr>
+<tr><td class="c">34</td><td>Unduh PDF</td><td>TC-PDF-02</td><td>Kepsek pratinjau PDF surat</td><td>1. Surat Keluar → Lihat<br>2. Klik Pratinjau PDF</td><td>PDF terbuka di tab baru</td><td></td><td class="c"></td></tr>
+<tr><td class="c">35</td><td>Cap Basah</td><td>TC-CAP-01</td><td>Admin upload surat cap basah</td><td>1. Buka surat approved<br>2. Upload file cap basah<br>3. Simpan</td><td>Status: Sudah diunggah</td><td></td><td class="c"></td></tr>
+<tr><td class="c">36</td><td>Cap Basah</td><td>TC-CAP-02</td><td>Guru unduh surat cap basah</td><td>1. Detail permintaan<br>2. Klik Unduh Cap Basah</td><td>File cap basah terunduh</td><td></td><td class="c"></td></tr>
+<tr><td class="c">37</td><td>Cap Basah</td><td>TC-CAP-03</td><td>Ortu belum bisa unduh sebelum cap basah</td><td>1. Buka detail permintaan</td><td>Pesan menunggu cap basah, belum ada tombol unduh</td><td></td><td class="c"></td></tr>
+<tr><td class="c">38</td><td>Cap Basah</td><td>TC-CAP-04</td><td>Orang tua unduh surat cap basah</td><td>1. Detail permintaan<br>2. Unduh Cap Basah</td><td>File cap basah berhasil diunduh</td><td></td><td class="c"></td></tr>
+
+<!-- KEAMANAN -->
+<tr><td class="c">39</td><td>Keamanan</td><td>TC-SEC-01</td><td>Akses tanpa login</td><td>1. Akses /dashboard tanpa login</td><td>Dialihkan ke halaman login</td><td></td><td class="c"></td></tr>
+<tr><td class="c">40</td><td>Keamanan</td><td>TC-SEC-02</td><td>Guru tidak bisa unduh PDF admin</td><td>1. Akses /letters/{id}/download</td><td>Akses ditolak (403)</td><td></td><td class="c"></td></tr>
+<tr><td class="c">41</td><td>Keamanan</td><td>TC-SEC-03</td><td>Ortu tidak bisa unduh cap basah orang lain</td><td>1. Akses URL unduh surat orang lain</td><td>Akses ditolak (403)</td><td></td><td class="c"></td></tr>
+<tr><td class="c">42</td><td>Keamanan</td><td>TC-SEC-04</td><td>Kepsek tidak bisa akses kelola pengguna</td><td>1. Akses /users</td><td>Akses ditolak (403)</td><td></td><td class="c"></td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<h2>5. Rekapitulasi Hasil Pengujian</h2>
+<table class="info">
+<tr>
+<th>Kategori</th>
+<th>Jumlah TC</th>
+<th>Sesuai</th>
+<th>Tidak Sesuai</th>
+<th>Belum Diuji</th>
+<th>% Sesuai</th>
+</tr>
+<tr><td>Autentikasi</td><td class="center">5</td><td class="center"></td><td class="center"></td><td class="center">5</td><td class="center"></td></tr>
+<tr><td>Dashboard</td><td class="center">3</td><td class="center"></td><td class="center"></td><td class="center">3</td><td class="center"></td></tr>
+<tr><td>Kelola Pengguna</td><td class="center">6</td><td class="center"></td><td class="center"></td><td class="center">6</td><td class="center"></td></tr>
+<tr><td>Kategori Surat</td><td class="center">3</td><td class="center"></td><td class="center"></td><td class="center">3</td><td class="center"></td></tr>
+<tr><td>Kelola Surat</td><td class="center">4</td><td class="center"></td><td class="center"></td><td class="center">4</td><td class="center"></td></tr>
+<tr><td>Permintaan Surat</td><td class="center">4</td><td class="center"></td><td class="center"></td><td class="center">4</td><td class="center"></td></tr>
+<tr><td>Persetujuan &amp; TTD</td><td class="center">7</td><td class="center"></td><td class="center"></td><td class="center">7</td><td class="center"></td></tr>
+<tr><td>Unduh PDF &amp; Cap Basah</td><td class="center">6</td><td class="center"></td><td class="center"></td><td class="center">6</td><td class="center"></td></tr>
+<tr><td>Keamanan</td><td class="center">4</td><td class="center"></td><td class="center"></td><td class="center">4</td><td class="center"></td></tr>
+<tr><td><strong>TOTAL</strong></td><td class="center"><strong>42</strong></td><td class="center"></td><td class="center"></td><td class="center"><strong>42</strong></td><td class="center"></td></tr>
+</table>
+
+<h2>6. Catatan Temuan Bug</h2>
+<table class="info">
+<tr><th>No</th><th>ID TC</th><th>Deskripsi Temuan</th><th>Tingkat</th><th>Status</th></tr>
+<tr><td class="center">1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="center">2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="center">3</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>7. Kesimpulan Pengujian</h2>
+<p>_________________________________________________________________________________________</p>
+<p>_________________________________________________________________________________________</p>
+
+<br>
+<table class="sign">
+<tr>
+<td>
+<p>Mengetahui,<br>Pembimbing</p>
+<br><br><br>
+<p>(___________________________)</p>
+</td>
+<td>
+<p>Tangerang, __________________<br>Pelaksana Pengujian</p>
+<br><br><br>
+<p>(___________________________)</p>
+</td>
+</tr>
+</table>
+
+<p class="note">Buka di Word: File → Open → pilih file ini → Save As → Word Document (.docx). Gunakan orientasi Landscape untuk tabel test case.</p>
+
+</body>
+</html>

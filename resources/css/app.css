@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#2d337a] hover:bg-[#252b66] text-white font-medium rounded-lg transition text-sm shadow-sm;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium rounded-lg transition text-sm;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-medium rounded-lg transition text-sm;
+    }
+
+    .card {
+        @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+    }
+
+    .form-label {
+        @apply block text-sm font-semibold text-gray-700 mb-1.5;
+    }
+
+    .form-label-optional {
+        @apply font-normal text-gray-400;
+    }
+
+    .form-input {
+        @apply w-full rounded-lg border-gray-200 bg-gray-50/50 px-4 py-2.5 text-sm text-gray-900 shadow-sm
+            placeholder:text-gray-400 transition
+            focus:border-[#2d337a] focus:bg-white focus:ring-2 focus:ring-[#2d337a]/20 focus:outline-none;
+    }
+
+    .form-input-error {
+        @apply border-red-300 bg-red-50/50 focus:border-red-500 focus:ring-red-500/20;
+    }
+
+    .form-hint {
+        @apply mt-1.5 text-xs text-gray-500 leading-relaxed;
+    }
+
+    .form-error {
+        @apply mt-1.5 text-xs text-red-600;
+    }
+
+    .form-section {
+        @apply space-y-5;
+    }
+
+    .form-section-title {
+        @apply text-sm font-semibold text-gray-900 pb-2 border-b border-gray-100;
+    }
+
+    .form-divider {
+        @apply border-t border-gray-100 my-6;
+    }
+
+    .form-actions {
+        @apply flex flex-wrap items-center gap-3 pt-6 mt-6 border-t border-gray-100;
+    }
+
+    .form-card {
+        @apply card overflow-hidden;
+    }
+
+    .form-card-header {
+        @apply px-6 py-5 border-b border-gray-100 bg-gradient-to-r from-[#2d337a]/5 to-transparent;
+    }
+
+    .form-card-body {
+        @apply px-6 py-6;
+    }
+
+    .form-radio-card {
+        @apply relative flex items-start gap-3 p-4 rounded-xl border-2 border-gray-200 bg-white cursor-pointer transition
+            hover:border-[#2d337a]/30 hover:bg-[#2d337a]/[0.02];
+    }
+
+    .form-radio-card:has(input:checked) {
+        @apply border-[#2d337a] bg-[#2d337a]/5 ring-1 ring-[#2d337a]/20;
+    }
+
+    .form-radio-card input {
+        @apply mt-0.5 text-[#2d337a] focus:ring-[#2d337a];
+    }
+
+    .form-file-zone {
+        @apply relative flex flex-col items-center justify-center w-full px-6 py-8 rounded-xl border-2 border-dashed border-gray-200 bg-gray-50/50
+            hover:border-[#2d337a]/40 hover:bg-[#2d337a]/[0.02] transition cursor-pointer;
+    }
+
+    .form-file-zone input[type="file"] {
+        @apply absolute inset-0 w-full h-full opacity-0 cursor-pointer;
+    }
+
+    .form-alert {
+        @apply flex gap-3 rounded-xl px-4 py-3.5 text-sm;
+    }
+
+    .form-alert-info {
+        @apply form-alert bg-blue-50 border border-blue-100 text-blue-800;
+    }
+
+    .form-alert-warning {
+        @apply form-alert bg-amber-50 border border-amber-100 text-amber-800;
+    }
+
+    .form-page-header {
+        @apply mb-8;
+    }
+
+    .form-page-title {
+        @apply text-2xl font-bold text-gray-900 tracking-tight;
+    }
+
+    .form-page-desc {
+        @apply text-gray-500 mt-1.5 text-sm max-w-2xl leading-relaxed;
+    }
+}
